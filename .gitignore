@@ -1,0 +1,6 @@
+# Ignore temporary files
+temp.txt
+
+# Ignore log files
+*.log
+*.jpg

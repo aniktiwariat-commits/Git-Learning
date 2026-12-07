@@ -1,0 +1,11 @@
+Name: Anik
+Role: BTech Computer Science Student
+Specialization: AI and Machine Learning
+
+Currently Learning:
+- C++
+- Git
+- GitHub
+
+Goal:
+Contribute to open-source projects.
